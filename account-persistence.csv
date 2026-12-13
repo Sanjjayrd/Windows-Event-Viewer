@@ -1,0 +1,62 @@
+Level,Date and Time,Source,Event ID,Task Category,User,Computer,Keywords,Message
+"Information","10/02/2026 02:14:10 PM","Microsoft-Windows-Security-Auditing","4720","User Account Management","N/A","CORP-DC01.corp.internal","Audit Success","A user account was created.
+
+Subject:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-500
+	Account Name:		Administrator
+	Account Domain:		CORP
+	Logon ID:		0x45210
+
+New Account:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-1099
+	Account Name:		temp-admin
+	Account Domain:		CORP
+
+Attributes:
+	SAM Account Name:	temp-admin
+	Display Name:		Temporary Administrator
+	User Principal Name:	temp-admin@corp.internal
+	Account Control:	Account Enabled
+"
+"Information","10/02/2026 02:15:32 PM","Microsoft-Windows-Security-Auditing","4732","User Account Management","N/A","CORP-DC01.corp.internal","Audit Success","A member was added to a security-enabled local group.
+
+Subject:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-500
+	Account Name:		Administrator
+	Account Domain:		CORP
+	Logon ID:		0x45210
+
+Target Account:
+	Security ID:		S-1-5-32-544
+	Group Name:		Administrators
+	Group Domain:		Builtin
+
+Member:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-1099
+	Member Name:		temp-admin
+"
+"Information","10/02/2026 02:20:00 PM","Microsoft-Windows-Security-Auditing","4624","Logon","N/A","CORP-DC01.corp.internal","Audit Success","An account was successfully logged on.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		CORP-DC01$
+	Account Domain:		CORP
+	Logon ID:		0x3E7
+
+Logon Information:
+	Logon Type:		10
+	Restricted Admin Mode:	-
+	Virtual Account:		No
+	Elevated Token:		Yes
+
+New Logon:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-1099
+	Account Name:		temp-admin
+	Account Domain:		CORP
+	Logon ID:		0x9B8A7C
+
+Network Information:
+	Workstation Name:	REMOTE-MGMT
+	Source Network Address:	10.10.10.25
+	Source Port:		51230
+"

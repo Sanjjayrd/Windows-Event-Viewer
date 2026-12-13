@@ -1,0 +1,93 @@
+Level,Date and Time,Source,Event ID,Task Category,User,Computer,Keywords,Message
+"Information","10/02/2026 08:30:15 AM","Microsoft-Windows-Security-Auditing","4624","Logon","N/A","DESKTOP-FIN01.corp.internal","Audit Success","An account was successfully logged on.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		DESKTOP-FIN01$
+	Account Domain:		CORP
+	Logon ID:		0x3E7
+
+Logon Information:
+	Logon Type:		2
+	Restricted Admin Mode:	-
+	Virtual Account:		No
+	Elevated Token:		No
+
+New Logon:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-1002
+	Account Name:		mgarcia
+	Account Domain:		CORP
+	Logon ID:		0x1A2B3C
+
+Network Information:
+	Workstation Name:	DESKTOP-FIN01
+	Source Network Address:	127.0.0.1
+	Source Port:		0
+"
+"Information","10/02/2026 08:31:00 AM","Microsoft-Windows-Security-Auditing","4688","Process Creation","N/A","DESKTOP-FIN01.corp.internal","Audit Success","A new process has been created.
+
+Creator Subject:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-1002
+	Account Name:		mgarcia
+	Account Domain:		CORP
+
+Process Information:
+	New Process ID:		0x14f0
+	New Process Name:	C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0x0c88
+	Process Command Line:	""C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE""
+"
+"Information","10/02/2026 08:35:22 AM","Microsoft-Windows-Security-Auditing","4688","Process Creation","N/A","DESKTOP-FIN01.corp.internal","Audit Success","A new process has been created.
+
+Creator Subject:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-1002
+	Account Name:		mgarcia
+	Account Domain:		CORP
+
+Process Information:
+	New Process ID:		0x1ab4
+	New Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0x14f0
+	Process Command Line:	""C:\Program Files\Google\Chrome\Application\chrome.exe"" --type=utility
+"
+"Information","10/02/2026 09:00:10 AM","Microsoft-Windows-Security-Auditing","4624","Logon","N/A","DESKTOP-HR02.corp.internal","Audit Success","An account was successfully logged on.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		DESKTOP-HR02$
+	Account Domain:		CORP
+	Logon ID:		0x3E7
+
+Logon Information:
+	Logon Type:		2
+	Restricted Admin Mode:	-
+	Virtual Account:		No
+	Elevated Token:		No
+
+New Logon:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-1005
+	Account Name:		dpatel
+	Account Domain:		CORP
+	Logon ID:		0x2C4D6E
+
+Network Information:
+	Workstation Name:	DESKTOP-HR02
+	Source Network Address:	127.0.0.1
+	Source Port:		0
+"
+"Information","10/02/2026 09:15:40 AM","Microsoft-Windows-Security-Auditing","4688","Process Creation","N/A","DESKTOP-HR02.corp.internal","Audit Success","A new process has been created.
+
+Creator Subject:
+	Security ID:		S-1-5-21-281928371-192837192-384729182-1005
+	Account Name:		dpatel
+	Account Domain:		CORP
+
+Process Information:
+	New Process ID:		0x21b0
+	New Process Name:	C:\Windows\System32\calc.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0x0d12
+	Process Command Line:	""C:\Windows\System32\calc.exe""
+"
